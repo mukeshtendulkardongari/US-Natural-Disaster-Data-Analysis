@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+raw_datasets/*.csv
+cleaned_dataset/*.csv
